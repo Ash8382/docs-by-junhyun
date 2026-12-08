@@ -13,7 +13,7 @@ export default function Home() {
             이준현
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            사용자를 위한 창의적 몰입, 성장을 즐기는 프론트엔드 개발자입니다.
+            사용자를 위한 창의적 몰입, 성장을 즐기는 Product Engineer입니다.
             <br />
             기획부터 배포까지 빈틈을 채우며 서비스를 주도합니다.
           </p>

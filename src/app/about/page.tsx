@@ -6,7 +6,7 @@ import { Timeline } from "@/components/Timeline";
 
 export const metadata = {
   title: "소개 - 이준현",
-  description: "프론트엔드 개발자 이준현을 소개합니다.",
+  description: "Product Engineer 이준현을 소개합니다.",
 };
 
 export default function AboutPage() {
@@ -28,7 +28,7 @@ export default function AboutPage() {
             <div>
               <h1 className="text-3xl font-bold tracking-tight">이준현</h1>
               <p className="text-lg text-muted-foreground mt-1">
-                Frontend Developer
+                Product Engineer
               </p>
             </div>
             <div className="flex flex-col gap-1.5 text-sm text-muted-foreground">
@@ -56,15 +56,15 @@ export default function AboutPage() {
               "기획부터 배포까지, 빈틈을 채우며 서비스를 주도하는 개발자입니다."
             </p>
             <p>
-              컴퓨터공학 전공과 전문 교육 과정을 통해 다진 탄탄한 기초를 바탕으로, 현재 <strong>픽케어(Pickcare)</strong>의 프론트엔드 개발자로 근무하고 있습니다.
+              컴퓨터공학 전공과 전문 교육 과정을 통해 다진 탄탄한 기초를 바탕으로, <strong>픽케어(Pickcare)</strong>에 프론트엔드 개발자로 입사해 <strong>Product Engineer</strong>로 일했습니다.
             </p>
             <p>
               입사 초기 백엔드 개발자가 부재한 상황에서 <strong>백엔드 로직까지 직접 구현</strong>하며 서비스 공백을 메웠고
               이후 프론트엔드 코드베이스의 <strong>거의 모든 영역을 주도적으로 리팩토링</strong>하여 유지보수성과 성능을 대폭 개선했습니다.
-              단순 구현에 그치지 않고 <strong>서비스 기획 단계부터 적극 참여</strong>하여 비즈니스 요구사항을 기술적으로 최적화하는 데 기여하고 있습니다.
+              단순 구현에 그치지 않고 <strong>서비스 기획과 디자인 단계부터 적극 참여</strong>하여 비즈니스 요구사항을 기술적으로 최적화하는 데 기여했습니다.
             </p>
             <p>
-              주어진 역할에 한계를 두지 않고 팀에 필요한 문제를 주도적으로 찾아 해결하는 올라운더 프론트엔드 개발자입니다.
+              주어진 역할에 한계를 두지 않고 팀에 필요한 문제를 주도적으로 찾아 해결하는 Product Engineer입니다.
             </p>
           </div>
         </section>

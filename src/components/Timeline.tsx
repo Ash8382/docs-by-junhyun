@@ -13,7 +13,7 @@ const items: TimelineItem[] = [
   {
     title: "PiCKCARE (픽케어)",
     role: "Frontend Developer",
-    period: "2025.10 ~ 현재",
+    period: "2025.10 ~ 2026.12",
     description: "프론트엔드 개발 및 서비스 기획 참여, 백엔드 로직 지원",
   },
   {

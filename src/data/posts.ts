@@ -12,6 +12,14 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "nvidia-nca-genl",
+    title: "NVIDIA NCA-GENL, 입문 자격증이라는데 입문이 아니었다",
+    description: "NVIDIA 생성형 AI 자격증 NCA-GENL은 Associate, 입문 등급이다. 그런데 공식 출제 범위를 열어 보니 트랜스포머 구조를 알고, 그걸 응용해 LLM을 튜닝하고, 만든 모델을 계속 평가하고 고쳐 나가는 일까지 들어 있었다. 공식 페이지와 원 논문을 따라가며 정리한 기록.",
+    date: "2026.12.09",
+    category: "post",
+    tags: ["AI", "LLM", "NVIDIA", "자격증", "NCA-GENL"],
+  },
+  {
     slug: "software-webgl-e2e-flaky",
     title: "흔들리던 e2e의 원인은 GPU 없이 그리는 WebGL이었다",
     description: "3D 포트폴리오 페이지의 e2e가 12번 중 10번 실패하던 원인을 찾아봤다. 범인은 키 입력이 아니라 GPU 없이 SwiftShader로 그리는 WebGL이 메인 스레드를 4초 붙잡은 것이었다. 소프트웨어 GL을 가려 처음부터 2D로 여는 방법과 Chrome 139부터 막힌 SwiftShader 자동 대체까지 직접 확인한 기록.",
